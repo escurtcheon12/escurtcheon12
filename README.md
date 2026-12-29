@@ -14,7 +14,7 @@ Driven by curiosity, I enjoy exploring emerging technologies, solving complex pr
 
 ### Programming Languages
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,go,php,rust,py,java)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=ts,js,go,php,py,java)](https://skillicons.dev)
 
 ### Frontend Development
 
@@ -22,7 +22,7 @@ Driven by curiosity, I enjoy exploring emerging technologies, solving complex pr
 
 ### Backend Development
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,go,rust)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,go)](https://skillicons.dev)
 
 ### Database & Storage
 
@@ -30,7 +30,7 @@ Driven by curiosity, I enjoy exploring emerging technologies, solving complex pr
 
 ### Mobile & Cross-Platform Development
 
-[![Mobile](https://skillicons.dev/icons?i=flutter,tauri)](https://skillicons.dev)
+[![Mobile](https://skillicons.dev/icons?i=react,flutter,dart,tauri)](https://skillicons.dev)
 
 ### Infrastructure & Development Tools
 
@@ -40,7 +40,7 @@ Driven by curiosity, I enjoy exploring emerging technologies, solving complex pr
 
 - Microservices Architecture
 - Monolithic Architecture
-- Event-Driven Architecture
+- Event Driven Architecture
 - Distributed Systems
 - RESTful APIs & gRPC
 
