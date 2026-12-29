@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Rizky 👋
 
-<!--
-**escurtcheon12/escurtcheon12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Tech Enthusiast | Problem Solver | Lifelong Learner**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineer passionate about building scalable,
+reliable, and maintainable software solutions.
+
+Experienced in fullstack development, microservices,
+monolithic systems, and event-driven architecture.
+
+I enjoy exploring emerging technologies, solving complex
+problems, and continuously improving my engineering skills.
+
+## Tech Stack
+
+- Frontend: React, Next.js, Vue.js, TypeScript, Tailwind CSS
+- Backend: Node.js, NestJS, Express.js, Go, PHP
+- Database: PostgreSQL, MongoDB, Redis, MySQL
+- DevOps: Docker, AWS, Linux, Git
+- Architecture: Microservices, Monolith, Event-Driven
+- Communication: REST API, gRPC
+
+## Interests
+
+- Software Architecture
+- System Design
+- Artificial Intelligence
+- Cloud Computing
+- Performance Optimization
+
+## Connect With Me
+
+[LinkedIn](https://linkedin.com/in/muhammad-rizky-syahroni-60b4a51ba)
